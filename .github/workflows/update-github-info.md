@@ -41,6 +41,7 @@ Read `notes/mona-notes.md` and follow Mona's editorial guidance.
 Fetch the latest public information from:
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/
 
 Update `site/content/github-info.md` with concise, practical, developer-focused information.
 Preserve useful existing content, add or revise the most relevant recent updates, and remove information that is clearly outdated.
