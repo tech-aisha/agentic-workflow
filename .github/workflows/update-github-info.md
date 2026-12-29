@@ -13,7 +13,6 @@ permissions:
   pull-requests: read
 strict: true
 model-routing: false
-model: sonnet
 network:
   allowed:
     - github.blog
