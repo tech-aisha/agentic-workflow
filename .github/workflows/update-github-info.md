@@ -12,6 +12,7 @@ permissions:
   issues: read
   pull-requests: read
 strict: true
+model-routing: false
 network:
   allowed:
     - github.blog
